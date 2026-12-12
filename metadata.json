@@ -1,0 +1,6 @@
+{
+  "name": "Clínica Integral Fortaleza",
+  "description": "Orientación confidencial y acompañamiento residencial y ambulatorio integral para personas adultas y sus familias en espacios rodeados de naturaleza en Chile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
